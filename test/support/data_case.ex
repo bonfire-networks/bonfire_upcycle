@@ -23,6 +23,8 @@ defmodule Bonfire.Upcycle.DataCase do
       import Ecto.Changeset
       import Ecto.Query
       # import Bonfire.Upcycle.DataCase
+
+      @moduletag :backend
     end
   end
 
