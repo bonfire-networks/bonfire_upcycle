@@ -26,7 +26,7 @@ defmodule Bonfire.Upcycle.MapLive do
   def fetch_place_things(filters, socket) do
     with {:ok, things} <-
            ValueFlows.Planning.Intent.Intents.many(filters) do
-      IO.inspect(things)
+      # IO.inspect(things)
 
       things =
         Enum.map(
