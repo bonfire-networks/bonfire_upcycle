@@ -39,7 +39,7 @@
           class="flex items-center gap-1"
           >
           <Bonfire.UI.Common.AvatarLive
-      parent_id={"intent_preview-#{id(@resource)}"}
+            parent_id={deterministic_dom_id(__MODULE__, id(@resource), "intent_preview", nil)}
             class="w-6 h-6 rounded-lg"
             user={e(@resource, :primary_accountable, nil) || @resource}
           />
