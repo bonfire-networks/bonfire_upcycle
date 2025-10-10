@@ -10,7 +10,7 @@
         :changeset,
         ValueFlows.Planning.Intent.validate_changeset()
       )}
-      opts={autocomplete: "off"}
+      opts={[autocomplete: "off"]}
       submit="ValueFlows.Planning.Intent:create"
     >
       <HiddenInput :if={@intent_url} name="redirect_after" value={@intent_url} />
@@ -36,7 +36,7 @@
         <Field name={:has_beginning}>
           {{:ok, datetime} = DateTime.now("Etc/UTC-6")
           datetime}
-          <DateTimeLocalInput name="has_beginning" opts={required: true} value={datetime} />
+          <DateTimeLocalInput name="has_beginning" opts={[required: true]} value={datetime} />
         </Field>
       </div>
 
@@ -52,7 +52,7 @@
           <div x-on:click="open = !open" class="flex w-full h-full">
             <TextInput
               value={@resource_name}
-              opts={required: true, placeholder: "Select a resource"}
+              opts={[required: true, placeholder: "Select a resource"]}
               class="input block w-full rounded-box text-base-content focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
             />
             {!-- <div class="absolute w-full">
@@ -96,7 +96,7 @@
           <div class="grid grid-cols-3 gap-1">
             <Field name={:has_numerical_value} class="w-full">
               <NumberInput
-                opts={placeholder: "00.00", value: @resource_quantity, min: 1, max: @resource_quantity, required: true}
+                opts={[placeholder: "00.00", value: @resource_quantity, min: 1, max: @resource_quantity, required: true]}
                 class="input w-full rounded-box text-base-content focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
               />
             </Field>
@@ -115,7 +115,7 @@
         <Field name={:due}>
           <DateTimeLocalInput
             name="due"
-            opts={required: true}
+            opts={[required: true]}
             class="input block w-full text-base-content rounded-box focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
           />
         </Field>
