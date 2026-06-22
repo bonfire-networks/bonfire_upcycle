@@ -21,4 +21,7 @@ defmodule Bonfire.Upcycle.Web.CreateResourceLive do
 
   @behaviour Bonfire.UI.Common.SmartInputModule
   def smart_input_module, do: [:upcycle_resource]
+
+  def smart_input_icon(_), do: "ph:leaf-duotone"
+  def smart_input_label(_), do: l("Resource")
 end

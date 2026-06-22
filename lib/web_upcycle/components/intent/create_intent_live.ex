@@ -17,4 +17,7 @@ defmodule Bonfire.Upcycle.Web.CreateIntentLive do
 
   @behaviour Bonfire.UI.Common.SmartInputModule
   def smart_input_module, do: [:upcycle_intent]
+
+  def smart_input_icon(_), do: "ph:handshake-duotone"
+  def smart_input_label(_), do: l("Offer or request")
 end

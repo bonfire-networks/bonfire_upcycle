@@ -30,4 +30,7 @@ defmodule Bonfire.Upcycle.Web.CreateTransferLive do
 
   @behaviour Bonfire.UI.Common.SmartInputModule
   def smart_input_module, do: [:upcycle_transfer]
+
+  def smart_input_icon(_), do: "ph:swap-duotone"
+  def smart_input_label(_), do: l("Transfer")
 end
