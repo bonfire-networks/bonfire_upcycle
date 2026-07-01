@@ -24,7 +24,7 @@ defmodule Bonfire.Upcycle.Web.HomeLive do
   """
 
   declare_extension(
-    "Upcycle",
+    l("Upcycle"),
     icon: @icon,
     description:
       l(
