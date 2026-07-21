@@ -8,7 +8,6 @@
       <img
         class="object-contain bg-base-content/5 rounded-xl h-[120px] w-[160px]"
         src={Media.image_url(@resource)}
-        "}
         alt="Resource image"
       />
     {/if}

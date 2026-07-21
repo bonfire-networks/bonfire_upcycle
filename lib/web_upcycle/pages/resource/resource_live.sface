@@ -26,7 +26,6 @@
           <img
             class="max-h-[400px] object-contain w-full"
             src={Media.image_url(@resource)}
-            "}
             alt="Resource image"
           />
         {/if}
