@@ -1,6 +1,9 @@
 defmodule Bonfire.Upcycle.Web.ResourceLive.Test do
   use ExUnit.Case, async: true
 
+  # bucket this into the backend CI leg: bare `ExUnit.Case` skips the tag the extension case templates apply, so without it this also runs in the federation job catch-all
+  @moduletag :backend
+
   # test "can show day of week" do
   #   assert Bonfire.Upcycle.Web.ResourceLive.get_last_activity(~D[2022-02-13]) ==
   #            "Sun Feb 13 2022"
