@@ -151,8 +151,8 @@
                       phx-value-resource_quantity={value}
                       phx-value-unit_id={unit_id}
                       phx-value-unit_name={unit}
-                      phx-click="assign"
-                      phx-target="#select_resource"
+                      phx-click="select_resource"
+                      phx-target={@myself}
                       class="block p-1 border-2 rounded-md hover:bg-blue-500 hover:text-white"
                     >
                       {name} - {value} {unit}
