@@ -73,7 +73,7 @@
                     phx-target="#select_resource"
                     class="block   p-1 hover:bg-blue-500 hover:text-white"
                   >
-                    {resource.name} - {e(resource, :onhand_quantity, :has_numerical_value, nil)}
+                    {resource.name} - {Bonfire.Quantify.Measure.display_value(e(resource, :onhand_quantity, :has_numerical_value, nil))}
                   </label>
                 </div>
               {/for}

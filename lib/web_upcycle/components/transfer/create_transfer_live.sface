@@ -142,7 +142,7 @@
                   onhand_quantity: %{has_numerical_value: value, has_unit: %{id: unit_id, label: unit}}
                 } <-
                   @resources || e(@smart_input_opts, :resources, nil)}
-                {#if value > 0}
+                {#if Decimal.compare(Bonfire.Quantify.Measure.to_decimal(value), 0) == :gt}
                   <div>
                     <label
                       x-on:click="open = false"

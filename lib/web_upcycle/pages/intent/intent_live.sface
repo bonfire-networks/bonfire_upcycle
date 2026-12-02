@@ -124,7 +124,7 @@
         class="flex flex-col gap-2 pt-5 border-t border-base-content/20"
       >
         <div class="text-sm font-bold text-base-content/70">{l("Quantity")}</div>
-        <div>{e(@intent, :resource_quantity, :has_numerical_value, nil)} {e(@intent, :resource_quantity, :has_unit, :label, "[units]")}</div>
+        <div>{Bonfire.Quantify.Measure.display_value(e(@intent, :resource_quantity, :has_numerical_value, nil))} {e(@intent, :resource_quantity, :has_unit, :label, "[units]")}</div>
       </div>
 
       <div

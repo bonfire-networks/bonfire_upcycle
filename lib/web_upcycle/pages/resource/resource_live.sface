@@ -79,7 +79,7 @@
 
       <div class="flex flex-col gap-2 pt-5 border-t border-base-content/20">
         <div class="text-sm font-bold text-base-content/70">{l("Quantity")}</div>
-        <div>{@resource.onhand_quantity.has_numerical_value} {@resource.onhand_quantity.has_unit.symbol}</div>
+        <div>{Bonfire.Quantify.Measure.display_value(@resource.onhand_quantity.has_numerical_value)} {@resource.onhand_quantity.has_unit.symbol}</div>
       </div>
 
       <div
