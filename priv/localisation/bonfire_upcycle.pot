@@ -237,7 +237,6 @@ msgstr ""
 msgid "Record a transfer"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/notifications https://campground.bonfire.cafe/post/01KY7PMZP5Q4CFEXPMZZSH672M https://campground.bonfire.cafe/post/01KY7PMXFJZ3TQV1AMR0RSGFKK https://campground.bonfire.cafe/feed/local
 #: lib/web_upcycle/components/resource/create_resource_live.ex:26
 #: lib/web_upcycle/components/transfer/create_transfer_live.sface:127
 #, elixir-autogen, elixir-format
@@ -310,7 +309,6 @@ msgstr ""
 msgid "To"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/notifications https://campground.bonfire.cafe/post/01KY7PMZP5Q4CFEXPMZZSH672M https://campground.bonfire.cafe/post/01KY7PMXFJZ3TQV1AMR0RSGFKK https://campground.bonfire.cafe/feed/local
 #: lib/web_upcycle/components/resource/resource_actions_live.sface:43
 #: lib/web_upcycle/components/transfer/create_transfer_live.ex:35
 #, elixir-autogen, elixir-format
@@ -369,20 +367,17 @@ msgstr ""
 msgid "   Create a new resource"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/notifications https://campground.bonfire.cafe/post/01KY7PMZP5Q4CFEXPMZZSH672M https://campground.bonfire.cafe/post/01KY7PMXFJZ3TQV1AMR0RSGFKK https://campground.bonfire.cafe/feed/local
 #: lib/web_upcycle/components/intent/create_intent_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Offer or request"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/settings/instance/extensions https://campground.bonfire.cafe/settings/user/extensions
 #: lib/web_upcycle/pages/home/home_live.ex:30
 #: lib/web_upcycle/pages/home/home_live.ex:30
 #, elixir-autogen, elixir-format
 msgid "Tools for networks of fablabs that receive contributions of materials from organizations in the community and share these with each other."
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/settings/instance/extensions https://campground.bonfire.cafe/settings/user/extensions
 #: lib/web_upcycle/pages/home/home_live.ex:27
 #, elixir-autogen, elixir-format
 msgid "Upcycle"
