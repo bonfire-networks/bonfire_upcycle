@@ -110,7 +110,14 @@ defmodule Bonfire.Upcycle.Web.HomeLive do
 
   def handle_params(%{"tab" => "my-intents" = tab} = _params, _url, socket) do
     current_user = current_user(socket)
-    intents = intents(%{agent: "me"}, socket)
+
+    # vf-graphql's `IntentFilterParams` has no `agent` (the provider or the receiver): ask for each and merge
+    intents =
+      Enum.uniq_by(
+        intents(%{provider: [current_user.id]}, socket) ++
+          intents(%{receiver: [current_user.id]}, socket),
+        & &1.id
+      )
 
     {:noreply,
      assign(socket,
@@ -140,12 +147,12 @@ defmodule Bonfire.Upcycle.Web.HomeLive do
   end
 
   @graphql """
-  query($provider: ID, $receiver: ID) {
+  query($provider: [ID!], $receiver: [ID!]) {
     intents(
       filter:{
-        provider: $provider,
-        receiver: $receiver,
-        status: "open"
+        providerId: $provider,
+        receiverId: $receiver,
+        finished: false
       },
       first: 100
     ) {

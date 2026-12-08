@@ -57,9 +57,8 @@ defmodule Bonfire.Upcycle.Web.TransfersLive do
         action {
           id
           label
-          note
           onhand_effect
-          resource_effect
+          accounting_effect
         }
         at_location {
           name

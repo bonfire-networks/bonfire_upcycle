@@ -40,7 +40,7 @@ defmodule Bonfire.Web.ViewInventoryLive do
     }
 
     extra_attrs = %{
-      resource_effect: "increment"
+      accounting_effect: "increment"
     }
 
     event_res = EconomicEvents.create(current_user, event_attrs, extra_attrs)
