@@ -147,37 +147,42 @@ defmodule Bonfire.Upcycle.Web.HomeLive do
         receiver: $receiver,
         status: "open"
       },
-      limit: 100
+      first: 100
     ) {
-        id
-        name
-        has_beginning
-        has_point_in_time
-        note
-        image
-        provider {
-          name
+      edges {
+        node {
           id
-          display_username
-        }
-        resource_quantity {
-          has_numerical_value
-          has_unit {
-            label
+          name
+          has_beginning
+          has_point_in_time
+          note
+          image
+          provider {
+            name
+            id
+            display_username
+          }
+          resource_quantity {
+            has_numerical_value
+            has_unit {
+              label
+            }
+          }
+          receiver {
+            name
+            id
+            display_username
+          }
+          resource_inventoried_as {
+            image
           }
         }
-        receiver {
-          name
-          id
-          display_username
-        }
-        resource_inventoried_as {
-          image
-        }
       }
+    }
   }
   """
-  def intents(params \\ %{}, socket), do: liveql(socket, :intents, params)
+  def intents(params \\ %{}, socket),
+    do: Bonfire.API.GraphQL.connection_nodes(liveql(socket, :intents, params))
 
   def handle_event("my_agent", %{}, socket) do
     my_agent = my_agent(socket)
