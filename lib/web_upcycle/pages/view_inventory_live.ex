@@ -57,10 +57,14 @@ defmodule Bonfire.Web.ViewInventoryLive do
   @graphql """
   {
     agents {
-      name
-      inventoried_economic_resources {
-        name
-        note
+      edges {
+        node {
+          name
+          inventoried_economic_resources {
+            name
+            note
+          }
+        }
       }
     }
   }

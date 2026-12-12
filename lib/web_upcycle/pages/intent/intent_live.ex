@@ -75,10 +75,11 @@ defmodule Bonfire.Upcycle.IntentLive do
             label
           }
         }
-        at_location {
-          id
-          name
-        }
+        # TODO: `atLocation` is out of the SDL until ValueFlows confirms it keeps it
+        # at_location {
+        #   id
+        #   name
+        # }
         provider {
           id
           name

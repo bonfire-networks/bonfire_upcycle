@@ -60,9 +60,10 @@ defmodule Bonfire.Upcycle.Web.TransfersLive do
           onhand_effect
           accounting_effect
         }
-        at_location {
-          name
-        }
+        # TODO: `atLocation` is out of the SDL until ValueFlows confirms it keeps it
+        # at_location {
+        #   name
+        # }
         provider {
           agent_type
           canonical_url

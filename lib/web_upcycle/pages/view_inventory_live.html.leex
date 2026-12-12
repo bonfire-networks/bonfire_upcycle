@@ -4,7 +4,7 @@
   </section>
   <%= if @inventoried_resources do %>
       <section>
-        <%= for agent <- @inventoried_resources.agents do %>
+        <%= for %{node: agent} <- @inventoried_resources.agents.edges do %>
           <%= for resource <- agent.inventoried_economic_resources do %>
             <div>
               <strong><%= resource.name %></strong>

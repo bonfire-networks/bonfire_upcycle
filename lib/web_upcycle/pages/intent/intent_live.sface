@@ -127,13 +127,14 @@
         <div>{Bonfire.Quantify.Measure.display_value(e(@intent, :resource_quantity, :has_numerical_value, nil))} {e(@intent, :resource_quantity, :has_unit, :label, "[units]")}</div>
       </div>
 
+      {!-- TODO: the intent's own `at_location` came first here, and may come back if `atLocation` returns to the SDL --}
       <div
-        :if={e(@intent, :at_location, :name, nil) || e(@intent, :provider, :primary_location, :name, nil) ||
+        :if={e(@intent, :provider, :primary_location, :name, nil) ||
           e(@intent, :receiver, :primary_location, :name, nil)}
         class="flex flex-col gap-2 pt-5 border-t border-base-content/20"
       >
         <div class="text-sm font-bold text-base-content/70">{l("Location")}</div>
-        <div>{e(@intent, :at_location, :name, nil) || e(@intent, :provider, :primary_location, :name, nil) ||
+        <div>{e(@intent, :provider, :primary_location, :name, nil) ||
             e(@intent, :receiver, :primary_location, :name, nil)}</div>
       </div>
     </div>
